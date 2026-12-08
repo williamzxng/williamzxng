@@ -14,6 +14,8 @@ I like taking a “what if?” far enough that someone else can try it. Right no
 
 I use AI to help prototype ideas, then try them in the browser and see what actually works.
 
+[![Last Ferry gameplay preview showing a ferry approaching a lit island terminal at night](https://pbs.twimg.com/amplify_video_thumb/2120526155241652224/img/E0NToO8LQIiMjXmM.jpg)](https://x.com/willz4400/status/2120526495693292025)
+
 **Last Ferry** · An interactive night crossing in Three.js. The ferry rocks with the waves and a second camera renders the island’s reflection for the water shader. [Take the ferry](https://williamzxng.github.io/last-ferry/) · [Source](https://github.com/williamzxng/last-ferry) · [Watch the clip](https://x.com/willz4400/status/2120526495693292025)
 
 **Stillframe** · A puzzle where you photograph scenery and turn the print into a path you can walk on. [Play Stillframe](https://williamzxng.github.io/stillframe/) · [Source](https://github.com/williamzxng/stillframe) · [Watch the clip](https://x.com/willz4400/status/2123817426638995782)
