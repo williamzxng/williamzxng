@@ -2,7 +2,7 @@
 
 I’m a creative technologist based in Sydney, Australia, with 2.5 years of experience across feature films, XR games and advertising.
 
-I’m transitioning from CG into applied AI, and build AI applications, autonomous agents and real-time interactive experiences.
+I’m transitioning from CG into applied AI, and building AI applications, autonomous agents and real-time interactive experiences.
 
 [X](https://x.com/williamzxng) · [LinkedIn](https://www.linkedin.com/in/williamzxng/)
 
