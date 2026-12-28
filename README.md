@@ -2,9 +2,6 @@
 
 I’m a creative developer based in Sydney, Australia. I build interactive 3D experiences and AI tools for the web.
 
-I started out in animation and VFX. At Alt.vfx, I modelled and animated 30+ levels for an XR puzzle game. At Industrial Light & Magic, I worked in paint and roto, using machine learning to help isolate subjects and clean up film footage.
-
-These days I use TypeScript, React and Three.js to bring my modelling, lighting and animation work into the browser. I also build AI agents that can talk in real time, research a question or test code changes in Docker.
 
 [X](https://x.com/williamzxng) · [LinkedIn](https://www.linkedin.com/in/williamzxng/)
 
